@@ -1,9 +1,30 @@
-body{
-    background-color: black;
+a:link{
+    color: red;
+    font-size: 30px;
 }
-h1{
-    color: yellow;
+a:hover{
+    color: #00ff4c;
+    font-size: 35px;
+    /* it will change the color and size of the link when hovered over */
 }
-p{
-    color:aliceblue
+a:active{
+    color:red;
+}
+li:hover{
+    color:hsl(139, 81%, 48%);
+}
+li:not(:hover){
+    color: red;
+}
+li:nth-child(odd){
+    background-color: hsl(189, 60%, 15%);
+}
+/* we can use even , 3n,2n,3n+1,3n+2, whichever formula in the nth-child() to specify on which you want background color or whatever */
+#hehe p{
+    background-color: hwb(59 4% 4%);
+    padding: 10px;
+    display: none;
+}
+#hehe:hover p{
+    display: block;
 }
